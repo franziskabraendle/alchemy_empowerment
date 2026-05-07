@@ -8,7 +8,7 @@ Install the requirements from "requirements.txt".
 
 ## data
 Most behavioral data and generated data necessary to exactly replicate the results from the paper can be found at https://keeper.mpdl.mpg.de/d/28c50dc3a6bf4d10995d/ . Copy all the folders labeled "data" in the respective sub folders. Additionally copy the folder "fastText" into the resources subfolder.
-The behavioral data of the ~29000 participants of the original game can be shared upon reasonable request by contacting me via "franziska.braendle@tuebingen.mpg.de"
+The behavioral data of the ~29000 participants of the original game can be shared upon reasonable request by contacting me via "frabraendle@gmail.com"
 
 ## Usage
 
